@@ -1,0 +1,65 @@
+# The conversation. Edit, commit, and the workflow redraws the pictures.
+# After changing an Arabic line, also run tools/arabic.py.
+
+[hero]      # the photo is data/photo.jpg, made by tools/photo.py
+hi     = "Hi, I’m"
+name   = "Ahmed Khaled"
+title  = ["AI/ML", "Engineer"]
+fields = ["Machine Learning", "Computer Vision", "LLM/RAG", "AI Agents"]
+
+[buttons]   # the lines that take turns on the big button; the links are in README.md
+portfolio = ["See my portfolio", "Meet my robots", "Talk to my AI"]
+
+[tailix]
+ask = "What have you built at Tailix?"
+say = ["The AI in a pet marketplace app. Three parts of it:"]
+
+[mekdam]
+ask = "And at Mekdam?"
+say = ["I’m an AI/ML trainee. Three projects so far:"]
+
+[fooled]
+ask = "Has a model ever fooled you?"
+say = ["Twice, in the same project."]
+
+[tools]
+ask  = "What do you work with?"
+list = ["Claude API", "RAG", "pgvector", "LangGraph", "LightGBM", "XGBoost", "TensorFlow", "PyTorch", "OpenCV",
+        "FastAPI", "Spring Boot", "Kafka", "Docker", "Cloud Run", "Python", "Java", "SQL", "TypeScript"]
+
+[arabic]
+ask = "هل تعمل بالعربية؟"
+say = ["نعم، العربية لغتي الأم", "وأعمل بها وبالإنجليزية كل يوم"]
+
+[box]       # links to the assistant on the portfolio
+questions = ["Ask me something else", "How did you catch the leaks?", "What would you build for us?"]
+
+# The projects from the CV, in its order.
+
+[card.ask-tailix]
+title = "Ask Tailix"
+text  = "Type “a kitten, 200 QAR” and get a basket ready to buy. Claude picks the products, my code sets every price."
+
+[card.search]
+title = "Arabic search"
+text  = "Finds the right product from Gulf Arabic, a typo or a description. It fuses trigram and pgvector results."
+
+[card.photo]
+title = "Photo search"
+text  = "Point your camera at a product to find it, or its closest match. A vision model reads the label only to break ties."
+
+[card.impound]
+title = "Vehicle impound"
+text  = "GPS smart locks and live alerts, in two languages. I ran the client sessions and gave the full live demo alone."
+
+[card.horses]
+title = "Horse recovery"
+text  = "15 models on 150,000+ race records. My first version caught 8.6% of the horses at risk. Now it catches 44%."
+
+[card.firewatch]
+title = "FireWatch"
+text  = "30% of my training images nearly matched test images. I removed them and scored it again: 0.670 mAP@50."
+
+[card.clv]
+title = "Customer value"
+text  = "An R² of 0.999 on 541,909 sales was a leak. Behind it I found a second one, then rebuilt it to forecast honestly."
